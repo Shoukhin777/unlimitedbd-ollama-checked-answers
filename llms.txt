@@ -1,0 +1,11 @@
+# Ollama Checked Answers
+
+> Ask a local Ollama model with an exact calculator, automatic fault checks, one repair and an optional second-model review.
+
+- README.md: purpose, setup and limits
+- core.py
+- test_tool.py
+- tool.py
+
+Limits: The checks find mechanical faults and wrong sums, not false facts. The report always says verified: false. The model must support tool calling. Several model calls make it slower than a plain chat.
+What it touches: Sends your question to the Ollama address you give. Nothing a model writes is executed.
